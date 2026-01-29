@@ -1,0 +1,40 @@
+APPENDIX A
+PERFORMANCE EVALUATION METRICS
+To rigorously assess model performance, both classification and regression metrics were computed. The mathematical formulations utilized in this study are defined as follows:
+A. Classification Metrics
+•	Accuracy: The ratio of correctly predicted observations to the total observations.
+TP + TN
+	Accuracy =	 	(1)
+TP + TN + FP + FN
+•	Precision: The ratio of correctly predicted positive observations to the total predicted positives.
+TP
+	Precision =	 	(2)
+TP + FP
+•	Recall (Sensitivity): The ratio of correctly predicted positive observations to all observations in the actual class.
+TP
+	Recall =	 	(3)
+TP + FN
+•	F1-Score: The harmonic mean of Precision and Recall.
+Precision · Recall
+	F1-Score = 2 ·	 	(4)
+Precision + Recall
+•	ROC-AUC: Area under the Receiver Operating Characteristic curve.
+Z 1
+	ROC-AUC =	TPR(FPR−1(x))dx	(5)
+0
+B. Regression Metrics
+To evaluate the fidelity of flood severity predictions, the following metrics were computed:
+•	Mean Absolute Error (MAE):
+	MAE  	(6)
+•	Mean Squared Error (MSE):
+	MSE  	(7)
+•	Coefficient of Determination (R2):
+	 	(8)
+•	Explained Variance Score (EVE):
+	EVE  	(9)
+APPENDIX B
+CLIMATE PROJECTION PARAMETERS
+The synthetic climate scenarios used for future flood risk projections (2023–2035) were constructed using the following specific adjustments based on regional climate change trends:
+•	Rainfall Adjustment: Annual rainfall totals were increased by 10% relative to historical means to simulate hydrological intensification.
+•	Temperature Adjustment: A linear warming trend was applied, simulating a 15% increase in thermal energyrelated variables over the 13-year horizon.
+•	Variability Preservation: Historical autocorrelation patterns were retained to ensure realistic seasonal fluctuations were maintained within the intensified mean values.
